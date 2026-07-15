@@ -1,0 +1,4 @@
+# Mode démo : le site ne doit pas être indexé avant la mise en production.
+# À remplacer par un Allow au lancement, avec le lien vers le sitemap.
+User-agent: *
+Disallow: /

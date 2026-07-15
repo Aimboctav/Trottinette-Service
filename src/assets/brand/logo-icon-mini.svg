@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Trottinette Service, icône mini pour 16 à 32 px : le badge écusson TS du
+       flyer, concept retenu par Octav. Simplifications pour les petites
+       tailles : écusson plein blanc avec monogramme en creux au lieu du style
+       filaire du flyer (les contours fins deviennent gris et baveux sous
+       32 px), texte courbe "Trottinette Service" supprimé (illisible sous
+       64 px), entrelacs du S et du T suggéré par un filet blanc à la
+       traversée de la potence du T. -->
+  <rect width="512" height="512" rx="100" fill="#0D0D0D"/>
+  <!-- écusson en contour blanc, comme sur le flyer -->
+  <path fill="#0D0D0D" stroke="#EAE8E6" stroke-width="30" stroke-linejoin="miter" d="M 140 84 L 372 84 L 414 128 L 414 310 L 256 434 L 98 310 L 98 128 Z"/>
+  <!-- S angulaire en blanc : barre haute à gauche, crochet à droite de la
+       potence, diagonale, barre basse -->
+  <path fill="#EAE8E6" d="M 148 200 L 258 200 L 258 242 L 148 242 Z"/>
+  <path fill="#EAE8E6" d="M 322 200 L 364 200 L 364 254 L 322 236 Z"/>
+  <path fill="#EAE8E6" d="M 176 206 L 318 308 L 290 340 L 148 238 Z"/>
+  <path fill="#EAE8E6" d="M 166 300 L 320 300 L 320 342 L 166 342 Z"/>
+  <!-- T : traverse blanche, canal sombre puis potence blanche par-dessus le S,
+       l'entrelacs du badge en version simplifiée -->
+  <path fill="#EAE8E6" d="M 148 130 L 364 130 L 364 174 L 148 174 Z"/>
+  <path fill="#0D0D0D" d="M 252 174 L 332 174 L 332 300 L 252 316 Z"/>
+  <path fill="#EAE8E6" d="M 266 174 L 318 174 L 318 288 L 266 306 Z"/>
+</svg>

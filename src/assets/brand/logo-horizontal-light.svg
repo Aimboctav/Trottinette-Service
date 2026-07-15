@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 640">
+  <!-- Trottinette Service, logo horizontal pour le header. Déclinaison pour fond clair.
+       Mêmes conventions que logo-full.svg : couleurs du flyer, coups de pinceau
+       simplifiés en aplats effilés, textes en Archivo Variable avec skewX(-8). -->
+  <path d="M 640 360 A 500 500 0 0 1 1580 385" fill="none" stroke="#F95B04" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <path fill="#F95B04" d="M 640 145 Q 900 120 1300 130 L 1750 145 Q 1350 172 1000 168 Q 770 163 640 145 Z" opacity="0.95"/>
+  <g transform="translate(20 70) scale(0.62)">
+  <!-- coups de pinceau au sol -->
+  <path fill="#F95B04" d="M 25 742 Q 240 718 520 728 T 940 745 Q 700 780 380 774 Q 145 768 25 742 Z"/>
+  <path fill="#C64A02" opacity="0.85" d="M 180 748 L 700 752 L 688 761 L 200 757 Z"/>
+  <path fill="#C64A02" opacity="0.55" d="M 330 765 L 560 765 L 552 770 L 340 769 Z"/>
+  <path fill="#F95B04" opacity="0.92" d="M 150 795 Q 400 784 640 790 L 760 797 Q 500 812 280 806 Q 190 803 150 795 Z"/>
+  <!-- roue arrière, bras puis garde-boue -->
+  
+  <g>
+    <circle cx="770" cy="615" r="100" fill="#0B0B0B" stroke="#141414" stroke-width="6"/>
+    <circle cx="770" cy="615" r="70" fill="none" stroke="#F95B04" stroke-width="10"/>
+    <circle cx="770" cy="615" r="58" fill="#0B0B0B"/>
+    <g stroke="#EAE8E6" stroke-width="13" stroke-linecap="round">
+      <line x1="770" y1="593" x2="770" y2="563"/>
+      <line x1="791" y1="608" x2="819" y2="599"/>
+      <line x1="783" y1="632" x2="800" y2="657"/>
+      <line x1="757" y1="632" x2="740" y2="657"/>
+      <line x1="749" y1="608" x2="721" y2="599"/>
+    </g>
+    <circle cx="770" cy="615" r="15" fill="#F95B04"/>
+    <circle cx="770" cy="615" r="5" fill="#0B0B0B"/>
+  </g>
+
+  <line x1="695" y1="606" x2="770" y2="615" stroke="#141414" stroke-width="28" stroke-linecap="round"/>
+  <line x1="695" y1="606" x2="770" y2="615" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 668 556 A 118 118 0 0 1 860 539" fill="none" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <!-- deck : châssis noir puis lame orange façon pinceau -->
+  <path fill="#0B0B0B" stroke="#141414" stroke-width="4" d="M 300 585 L 700 594 L 700 616 L 300 607 Z"/>
+  <path fill="#F95B04" d="M 250 593 Q 288 582 330 587 L 702 596 Q 716 612 706 640 L 332 630 Q 280 626 250 593 Z"/>
+  <path fill="#C64A02" opacity="0.85" d="M 300 610 L 660 618 L 662 628 L 302 620 Z"/>
+  <!-- potence penchée vers la roue arrière : haut orange, collier de pliage
+       noir, fourche vers le moyeu -->
+  <line x1="310" y1="100" x2="276" y2="440" stroke="#141414" stroke-width="38" stroke-linecap="round"/>
+  <line x1="310" y1="100" x2="276" y2="440" stroke="#F95B04" stroke-width="30" stroke-linecap="round"/>
+  <line x1="276" y1="440" x2="262" y2="585" stroke="#141414" stroke-width="42" stroke-linecap="round"/>
+  <line x1="276" y1="440" x2="262" y2="585" stroke="#0B0B0B" stroke-width="34" stroke-linecap="round"/>
+  <path d="M 268 592 Q 225 604 178 613" fill="none" stroke="#141414" stroke-width="24" stroke-linecap="round"/>
+  <path d="M 268 592 Q 225 604 178 613" fill="none" stroke="#0B0B0B" stroke-width="17" stroke-linecap="round"/>
+  <!-- roue avant puis garde-boue -->
+  
+  <g>
+    <circle cx="175" cy="615" r="100" fill="#0B0B0B" stroke="#141414" stroke-width="6"/>
+    <circle cx="175" cy="615" r="70" fill="none" stroke="#F95B04" stroke-width="10"/>
+    <circle cx="175" cy="615" r="58" fill="#0B0B0B"/>
+    <g stroke="#EAE8E6" stroke-width="13" stroke-linecap="round">
+      <line x1="175" y1="593" x2="175" y2="563"/>
+      <line x1="196" y1="608" x2="224" y2="599"/>
+      <line x1="188" y1="632" x2="205" y2="657"/>
+      <line x1="162" y1="632" x2="145" y2="657"/>
+      <line x1="154" y1="608" x2="126" y2="599"/>
+    </g>
+    <circle cx="175" cy="615" r="15" fill="#F95B04"/>
+    <circle cx="175" cy="615" r="5" fill="#0B0B0B"/>
+  </g>
+
+  <path d="M 59 561 A 128 128 0 0 1 291 561" fill="none" stroke="#0B0B0B" stroke-width="24" stroke-linecap="round"/>
+  <path d="M 52 556 A 140 140 0 0 1 302 556" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+  <!-- barre de guidon, poignées, levier de frein et câble -->
+  <line x1="223" y1="95" x2="368" y2="85" stroke="#141414" stroke-width="30" stroke-linecap="round"/>
+  <line x1="223" y1="95" x2="368" y2="85" stroke="#F95B04" stroke-width="22" stroke-linecap="round"/>
+  <line x1="223" y1="95" x2="260" y2="93" stroke="#0B0B0B" stroke-width="24" stroke-linecap="round"/>
+  <line x1="356" y1="86" x2="372" y2="84" stroke="#0B0B0B" stroke-width="26" stroke-linecap="round"/>
+  <line x1="268" y1="105" x2="238" y2="130" stroke="#0B0B0B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 240 132 C 222 195 240 258 290 298" fill="none" stroke="#141414" stroke-width="5" opacity="0.9"/>
+</g>
+  
+  <g transform="skewX(-8)" font-family="'Archivo Variable', Archivo, 'Arial Narrow', Impact, sans-serif" font-weight="900" style="font-stretch:82%">
+    <text x="722.15" y="300" font-size="143" fill="#141414" text-anchor="start" textLength="780">TROTTINETTE</text>
+    <text x="746.316" y="472" font-size="215" fill="#F95B04" text-anchor="start" textLength="780">SERVICE</text>
+    <rect x="749.407" y="494" width="780" height="5" fill="#141414" opacity="0.75"/>
+    <text x="759.3825" y="565" font-size="48" fill="#141414" text-anchor="start" textLength="780">ATELIER <tspan fill="#F95B04">•</tspan> RÉPARATION <tspan fill="#F95B04">•</tspan> ENTRETIEN</text>
+  </g>
+
+</svg>

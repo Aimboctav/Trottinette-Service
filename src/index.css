@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff6b1a;
+  --color-primary-hover: #e55a0d;
+  --color-dark: #0d0d0d;
+  --color-dark-card: #1a1a1a;
+  --color-light: #fafaf8;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+
+  --font-display: "Archivo Variable", Archivo, sans-serif;
+  --font-sans: "Inter Variable", Inter, system-ui, sans-serif;
+
+  --animate-marquee: marquee 28s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-light font-sans text-dark antialiased;
+  }
+
+  /* Focus clavier visible partout, sans gêner la souris. */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Titres de section : Archivo noir, esprit condensé atelier */
+  .heading-display {
+    @apply font-display font-black uppercase tracking-tight;
+    font-stretch: 90%;
+  }
+}
